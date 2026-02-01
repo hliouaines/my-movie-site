@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Movie Site</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 24px; }
+    .grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+    .card { border: 1px solid #ddd; border-radius: 12px; padding: 14px; }
+    .card h3 { margin: 10px 0 8px; }
+    iframe { width: 100%; aspect-ratio: 16/9; border: 0; border-radius: 10px; }
+  </style>
+</head>
+<body>
+  <h1>🎬 My Movies</h1>
+  <p>Videos are embedded (hosted on YouTube/Vimeo). The site is hosted on GitHub Pages.</p>
+
+  <div class="grid">
+    <div class="card">
+      <iframe
+        src="https://www.youtube.com/embed/The_Tudors"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+      </iframe>
+      <h3>Movie Title 1</h3>
+      <p>Short description here.</p>
+    </div>
+
+    <div class="card">
+      <iframe
+        src="https://www.youtube.com/embed/VIDEO_ID_HERE"
+        allowfullscreen>
+      </iframe>
+      <h3>Movie Title 2</h3>
+      <p>Short description here.</p>
+    </div>
+  </div>
+</body>
+</html>
